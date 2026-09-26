@@ -55,8 +55,8 @@
 
         lower {
             bindings = <
-&kp LS(GRAVE)  &kp EXCLAMATION  &kp AT_SIGN  &kp LA(NUMBER_3)  &kp UNDERSCORE  &kp PERCENT  &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSPACE
-&kp TILDE      &kp EXCLAMATION  &kp AT_SIGN  &kp HASH          &kp DOLLAR      &kp PERCENT  &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PIPE
+&kp LS(GRAVE)  &kp EXCLAMATION  &kp AT_SIGN  &kp LA(NUMBER_3)  &kp DOLLAR      &kp PERCENT  &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSPACE
+&kp TILDE      &kp EXCLAMATION  &kp AT_SIGN  &kp HASH          &kp UNDERSCORE  &kp PERCENT  &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PIPE
 &kp CAPSLOCK   &trans           &kp BSLH     &kp FSLH          &kp MINUS       &kp DOT      &kp EQUAL  &kp PLUS       &kp ASTERISK  &kp LEFT_BRACE        &kp RIGHT_BRACE        &trans
 &trans         &trans           &trans       &trans            &trans          &kp DELETE   &kp SPACE  &mo 3          &kp C_PREV    &kp HOME              &kp END                &kp C_NEXT
             >;
